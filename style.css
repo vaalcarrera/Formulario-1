@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding:0;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 4%;
+    font-family: Arial, sans-serif;
+    background-color: rgb(222, 222, 222);
+}
+
+.conteiner {
+    border: 1px solid rgb(127, 170, 217);
+    border-radius: 20px;
+    height: 85%;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+}
+
+.form-title {
+    text-align: center;
+    padding: 15px 20px;
+    background-color: rgb(127, 170, 217);
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-content {
+    padding: 20px 30px;
+}
+
+label {
+    display: inline-block;
+    font-weight: bold;
+}
+
+.campo {
+    margin-bottom: 8px;
+    margin-top: 10px;
+}
+
+span {
+    display: flex;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+}
+
+input, select {
+    width: 95%;
+    border: 1px solid #ccc;
+    border-radius: 50px;
+    padding: 10px;
+}
+
+.botones {
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    border-radius: 50px;
+    width: 100%;
+    background-color: rgb(127, 170, 217);
+}
+
+
+
+/* --- ALTO CONTRASTE --- */
+
+body.high-contrast {
+  background: #000;
+  color: #fff;
+}
+
+body.high-contrast .conteiner {
+  background: #111;
+  border: 2px solid yellow;
+}
+
+body.high-contrast .form-title {
+    background-color: yellow;
+    color: #000;
+}
+
+body.high-contrast input, body.high-contrast select {
+  background: #000;
+  color: #fff;
+  border: 1px solid yellow;
+}
+
+body.high-contrast button {
+  background: yellow;
+  color: #000;
+}

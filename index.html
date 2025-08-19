@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="conteiner">
+        <div class="form-title">
+            <h2>Datos personales:</h2>
+        </div>
+        <div class="form-content">
+            <div class="formulario">
+
+                <form id="datosPersonales">
+
+                    <div class="campo">
+                        <label for="nombre">Nombre: <span id="error-nombre" class="error"></span></label>
+                        <input type="text" id="nombre" name="nombre">
+                    </div>
+
+                    <div class="campo">
+                        <label for="apellido">Apellido: <span id="error-apellido" class="error"></span> </label> 
+                        <input type="text" id="apellido" name="apellido">
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">Email: <span id="error-email" class="error"></span></label>
+                        <input type="text" id="email" name="email">
+                    </div>
+
+                    <div class="campo">
+                        <label for="fecha_nacimiento">Fecha de nacimiento: <span id="error-nacimiento" class="error"></span> </label>
+                        <input type="date" id="fecha_nacimiento" name="fecha_nacimiento">
+                    </div>
+
+                    <div class="campo">
+                        <label for="pais_residencia">País de residencia: <span id="error-residencia" class="error"></span></label>
+                        <select id="pais_residencia" name="pais_residencia">
+                            <option value="">Selecciona un país</option>
+                            <option value="ar">Argentina</option>
+                            <option value="br">Brasil</option>
+                            <option value="co">Colombia</option>
+                            <option value="cl">Chile</option>
+                            <option value="es">España</option>
+                            <option value="us">Estados Unidos</option>
+                            <option value="fr">Francia</option>
+                            <option value="uy">Uruguay</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="botones">
+                        <button type="submit">Enviar formulario</button>
+                        <button type="button" id="btn-contraste">Contraste alto</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
